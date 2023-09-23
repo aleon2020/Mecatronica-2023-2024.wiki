@@ -5,3 +5,9 @@
 Esta asignatura se imparte en abierto y todo su contenido se encuentra en esta wiki: 
 
 https://github.com/myTeachingURJC/Mecatronica/wiki
+
+# 2. Wiki y otros archivos
+
+Una de las partes a evaluar en esta asignatura es la del trabajo personal (20%), que consiste en realizar una bitácora personal en la wiki de este repositorio de Github, en la cual se tiene un apartado por cada una de las sesiones vistas en clase, tanto de teoría como de práctica, donde se da una breve descripción de lo que se ha realizado en cada una de ellas (contenidos teóricos, retos, etc).
+
+Directorios 'Sesión Práctica X: NombreSesión' y 'Sesión Teórica X: NombreSesión': Cada uno de estos directorios contienen todo lo utilizado para realizar la wiki en todas y cada una de las sesiones, desde ejemplos vistos en clase hasta ficheros fuente o contenido multimedia que se ha utilizado para resolver los retos propuestos tanto en las clases teóricas como en las clases prácticas.
