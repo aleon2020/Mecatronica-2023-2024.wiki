@@ -1,11 +1,1 @@
-# Mi wiki
-
-Esto es una prueba de mi wiki
-
-## Esto es un apartado h2
-
-Este texto está en **negrita**
-
-## Ejemplo de poner una imagen en la wiki
-
-![](https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/L2/Logo-urjc.png?raw=true)
+¡Bienvenido! Soy Alberto León Luengo, alumno matriculado en el grado de Ingeniería en Robótica Software, y en este repositorio se encuentran todos los materiales correspondientes a la asignatura de Mecatrónica de cuarto curso.
