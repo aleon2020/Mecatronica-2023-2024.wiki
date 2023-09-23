@@ -2,6 +2,6 @@
 
 # TEORÍA
 
-* S0. Presentación
+* [S0. Presentación](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/S0.-Presentaci%C3%B3n)
 
 # LABORATORIO
