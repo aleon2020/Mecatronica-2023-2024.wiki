@@ -2,9 +2,7 @@
 
 # 1. Material para abordar la asignatura
 
-Esta asignatura se imparte en abierto y todo su contenido se encuentra en esta wiki: 
-
-https://github.com/myTeachingURJC/Mecatronica/wiki
+Esta asignatura se imparte en abierto y todo su contenido se encuentra en esta [WIKI](https://github.com/myTeachingURJC/Mecatronica/wiki)
 
 # 2. Wiki y otros archivos
 
