@@ -8,3 +8,4 @@
 # LABORATORIO
 
 * [L1. Github y VSCode](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/L1.-Github-y-VSCode)
+* [L2. Markdown y Github Wiki](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/L2.-Markdown-y-Github-Wiki)
