@@ -5,3 +5,9 @@ En esta tercera sesión de práctica, la cual ha sido extendida a dos sesiones, 
 # 2. Ejercicios propuestos
 
 Una vez finalizada la clase, se nos han propuesto una serie de ejercicios para dominar todo lo aprendido. A continuación se muestran todos y cada uno de los ejercicios propuestos y la solución que he aportado a cada uno de ellos:
+
+## 2.1 Ejercicio 1: Dibujar un robot con rectángulos
+
+Dibuja un boceto de un robot usando sólo rectángulos. Para ello los tendrás que mover, escalar y cambiar de color. Guárdalo en un fichero y súbelo a tu repositorio personal de mecatrónica.
+
+IMAGEN SOLUCIÓN EJERCICIO 1
