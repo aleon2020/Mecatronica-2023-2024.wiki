@@ -1,3 +1,7 @@
 # 1. Conceptos vistos durante la clase (27-09-2023 y 02-10-2023)
 
 En esta tercera sesión de práctica, la cual ha sido extendida a dos sesiones, hemos visto una introducción a Inkscape, un programa de diseño 2D en el que hemos aprendido a hacer dibujos y otras ilustraciones utilizando elementos básicos como cuadrados, rectángulos, círculos y otras figuras geométricas, además de utilizar otro tipo de herramientas como los nodos, la pluma y el ajuste de elementos.
+
+# 2. Ejercicios propuestos
+
+Una vez finalizada la clase, se nos han propuesto una serie de ejercicios para dominar todo lo aprendido. A continuación se muestran todos y cada uno de los ejercicios propuestos y la solución que he aportado a cada uno de ellos:
