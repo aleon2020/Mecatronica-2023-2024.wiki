@@ -8,8 +8,10 @@ Una vez finalizada la clase, se nos han propuesto una serie de ejercicios para d
 
 ## 2.1 Ejercicio 1: Dibujar un robot con rectángulos
 
-Dibuja un boceto de un robot usando sólo rectángulos. Para ello los tendrás que mover, escalar y cambiar de color. Guárdalo en un fichero y súbelo a tu repositorio personal de mecatrónica.
+Dibuja un boceto de un robot usando sólo rectángulos. Para ello los tendrás que mover, escalar y cambiar de color.
+
+A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 1.svg')
 
 <p align="center">
-  <img src="/">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%201%20(captura).png?raw=true/">
 </p>
