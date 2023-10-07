@@ -10,3 +10,4 @@
 
 * [L1. Github y VSCode](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/L1.-Github-y-VSCode)
 * [L2. Markdown y Github Wiki](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/L2.-Markdown-y-Github-Wiki)
+* [L2-bis. Diseño 2D (Inkscape)](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/L2%E2%80%90bis.-Dise%C3%B1o-2D-(Inkscape))
