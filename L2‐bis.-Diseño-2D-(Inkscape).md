@@ -10,8 +10,18 @@ Una vez finalizada la clase, se nos han propuesto una serie de ejercicios para d
 
 Dibuja un boceto de un robot usando sólo rectángulos. Para ello los tendrás que mover, escalar y cambiar de color.
 
-A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 1.svg')
+A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 1.svg'):
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%201%20(captura).png?raw=true/">
+</p>
+
+## 2.2 Ejercicio 2: Cadena de eslabones rectangulares
+
+Para practicar la rotación, la duplicación de objetos y en general todo lo que hemos aprendido hasta ahora te propongo que dibujes una cadena de eslabones. Todos los eslabones deben tener las mismas dimensiones y se diferencian en el color, la posición y la rotación.
+
+A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 2.svg'):
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%202%20(captura).png?raw=true/">
 </p>
