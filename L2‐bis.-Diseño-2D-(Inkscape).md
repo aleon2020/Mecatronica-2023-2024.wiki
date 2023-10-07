@@ -25,3 +25,13 @@ A continuación adjunto una captura en la que se muestra mi solución a este eje
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%202%20(captura).png?raw=true/">
 </p>
+
+## 2.3 Ejercicio 3: Cadena de eslabones redondeados y sin relleno
+
+El reto es modificar la cadena de eslabones del reto 2 para eliminar el relleno, activar el trazo con el color del relleno del eslabón ,establecer la anchura del trazo a 3 píxeles y redondear los bordes a su máxima curvatura.
+
+A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 3.svg'):
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%203%20(captura).png?raw=true/">
+</p>
