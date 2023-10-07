@@ -40,6 +40,8 @@ A continuación adjunto una captura en la que se muestra mi solución a este eje
 
 Usando las diferentes formas (círculo, elipse, etc) dibuja un comecocos, una tarta con un pedazo cortado, la vista superior de un eje aplanadado y un arco.
 
+A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 4.svg'):
+
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%204%20(captura).png?raw=true/">
 </p>
@@ -48,6 +50,8 @@ Usando las diferentes formas (círculo, elipse, etc) dibuja un comecocos, una ta
 
 Para practicar la creación de trayectos compuestos de segmentos rectos, vamos a crear mosaicos o grupos de figuras geométricas: estrellas, triǵangulos, pentágonos, flechas...
 
+A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 5.svg'):
+
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%205%20(captura).png?raw=true/">
 </p>
@@ -55,6 +59,8 @@ Para practicar la creación de trayectos compuestos de segmentos rectos, vamos a
 ## 2.6 Ejercicio 6: Objetos con curvas
 
 Para practicar la creación de objetos con trayectos curvos (usando curvas de bezier) te propongo que dibujes una nube, una mano, una margarita y una cara vista de perfil, usando la herramienta de la pluma para generar los contornos.
+
+A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 6.svg'):
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%206%20(captura).png?raw=true/">
