@@ -35,3 +35,11 @@ A continuación adjunto una captura en la que se muestra mi solución a este eje
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%203%20(captura).png?raw=true/">
 </p>
+
+## 2.4 Ejercicio 4: Usando las formas círculo / elipse
+
+Usando las diferentes formas (círculo, elipse, etc) dibuja un comecocos, una tarta con un pedazo cortado, la vista superior de un eje aplanadado y un arco.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%204%20(captura).png?raw=true/">
+</p>
