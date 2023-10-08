@@ -1,4 +1,5 @@
-# 1. Conceptos vistos durante la clase (27-09-2023 y 02-10-2023)
+# 1. Conceptos vistos durante la clase (27-09-2023 y 
+02-10-2023)
 
 En esta [tercera sesión de práctica](https://github.com/myTeachingURJC/Mecatronica/wiki/L2_bis:-Dise%C3%B1o-2D.-Inkscape), la cual ha sido extendida a dos sesiones, hemos visto una introducción a Inkscape, un programa de diseño 2D en el que hemos aprendido a hacer dibujos y otras ilustraciones utilizando elementos básicos como cuadrados, rectángulos, círculos y otras figuras geométricas, además de utilizar otro tipo de herramientas como los nodos, la pluma y el ajuste de elementos.
 
@@ -110,4 +111,14 @@ A continuación adjunto una captura en la que se muestra mi solución a este eje
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%2010%20(captura).png?raw=true/">
+</p>
+
+## 2.11 Ejercicio 11: Cadena cinemática
+
+Dibuja una cadena cinemática compuesta por los eslabones del ejercicio 10 (mismas dimensiones). Une unos eslabones con otros utilizando los ajustes a elementos. Coloca el texto en una capa separada.
+
+A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 11.svg'):
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%2011%20(captura).png?raw=true/">
 </p>
