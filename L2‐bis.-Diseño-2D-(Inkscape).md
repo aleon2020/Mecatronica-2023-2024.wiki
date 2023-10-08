@@ -65,3 +65,13 @@ A continuación adjunto una captura en la que se muestra mi solución a este eje
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%206%20(captura).png?raw=true/">
 </p>
+
+## 2.7 Ejercicio 7: Piezas del tetris
+
+Dibuja las piezas del tetris utilizando la técnica de la geometría constructiva. Parte de un cuadrado (de cualquier dimensión) y mediante duplicado y unión crea diferentes piezas.
+
+A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 7.svg'):
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%207%20(captura).png?raw=true/">
+</p>
