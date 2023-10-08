@@ -75,3 +75,13 @@ A continuación adjunto una captura en la que se muestra mi solución a este eje
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%207%20(captura).png?raw=true/">
 </p>
+
+## 2.8 Ejercicio 8: Cabeza de un robot
+
+Dibuja una cabeza de robot. Para hacer las antenas dibuja primero una en posición vertical a partir de la unión de un rectángulo y un círculo. Luego rótalo, cópialo y aplica una simetría en el eje y.
+
+A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 8.svg'):
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%208%20(captura).png?raw=true/">
+</p>
