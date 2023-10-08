@@ -85,3 +85,19 @@ A continuación adjunto una captura en la que se muestra mi solución a este eje
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%208%20(captura).png?raw=true/">
 </p>
+
+## 2.9 Ejercicio 9: Dibuja un eslabón utilizando guías y ajustes a elementos
+
+Dibuja un eslabón. Debe ser geométricamente perfecto, compuesto por la unión de dos círculos en los extremos y un rectángulo central.
+
+La clave están en usar las guías y los ajustes a elementos (snap). Crea un círculo y ajústale dos guías, una vertical y una horizontal que pasen por su centro. Luego ajusta otras dos guías que pasen por la parte superior y por la inferior.
+
+Copia el círculo y muévelo al otro extremo. Coloca una guía vertical central. Añade el rectángulo central.
+
+Aplica una operación Booleana de Unión. Coloca dos nuevos círculos encima, que hacen de alojamientos para el eje. Agrúpalo todo para que sea un único eslabón.
+
+A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 9.svg'):
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%209%20(captura).png?raw=true/">
+</p>
