@@ -5,6 +5,7 @@
 * [S0. Presentación](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/S0.-Presentaci%C3%B3n)
 * [S1. Robots](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/S1.-Robots)
 * [S2. Estructuras mecánicas](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/S2.-Estructuras-mec%C3%A1nicas)
+* [S3. Estructuras mecánicas (II)](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/S3.-Estructuras-mec%C3%A1nicas-(II))
 
 # LABORATORIO
 
