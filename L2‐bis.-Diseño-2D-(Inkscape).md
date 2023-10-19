@@ -126,7 +126,9 @@ A continuación adjunto una captura en la que se muestra mi solución a este eje
 
 En este reto te propongo que crees tu propio robot Peper, usando la técnica de calcado.
 
-IMAGEN ENUNCIADO EJERCICIO 12
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Enunciado%20Reto%2012.png?raw=true/">
+</p>
 
 A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 12.svg'):
 
