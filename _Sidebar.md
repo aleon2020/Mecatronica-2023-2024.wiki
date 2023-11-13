@@ -17,3 +17,4 @@
 * [L4. Diseño 3D (Croquis)](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/L4.-Dise%C3%B1o-3D-(Croquis))
 * [L5. Diseño digital (FPGAs libres y IceStudio)](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/L5.-Dise%C3%B1o-digital-(FPGAs-libres-y-IceStudio))
 * [L6. Diseño digital II (Domadores de bits)](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/L6.-Dise%C3%B1o-digital-II-(Domadores-de-bits))
+* [L7. Diseño digital III (Señales y tiempo)](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/L7.-Dise%C3%B1o-digital-III-(Se%C3%B1ales-y-tiempo))
