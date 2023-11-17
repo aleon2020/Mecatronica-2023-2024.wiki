@@ -140,3 +140,33 @@ La matriz de Coriollis estará en función de parámetros de la matriz de masas.
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Din%C3%A1mica%202%20(2).png?raw=true">
 </p>
+
+## 4.5 Coeficientes hidrodinámicos
+
+Existen varios efectos hidrodinámicos que afectan a los cuerpos rígidos sumergidos en el agua.
+
+Para este caso se tratará el efecto de la masa añadida y el del coeficiente de fricción viscosa.
+
+En una simulación CFD se pueden determinar parámetros de este tipo, sin embargo, están supeditados a la geometría del cuerpo.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Coeficientes%20Hidrodin%C3%A1micos%201.png?raw=true">
+</p>
+
+Los efectos hidrodinámicos pueden ser modelados a partir de los efectos de la masa añadida, los efectos de Coriollis añadidos y el coeficiente de fricción viscoso del fluido.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Coeficientes%20Hidrodin%C3%A1micos%202%20(1).png?raw=true">
+</p>
+
+La masa añadida es un componente de los efectos hidrodinámicos en los cuales el agua circundante al cuerpo ejerce un efecto análogo a como si se tuviera una masa de más en el desplazamiento.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Coeficientes%20Hidrodin%C3%A1micos%202%20(2).png?raw=true">
+</p>
+
+El coeficiente de fricción viscoso genera unas no linealidades al ser un valor que se encuentra en función del cuadrado de la velocidad (también puede ser modelado como la combinación lineal de dos componentes de fricción).
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Coeficientes%20Hidrodin%C3%A1micos%202%20(3).png?raw=true">
+</p>
