@@ -55,3 +55,9 @@ Problemas en La manipulación de pequeños objetos y desplazamientos cortos.
 * Diseño e implementación de estrategias de control para lograr agarrar objetos bajo el agua.
 
 * Implementar una estrategia de control y supervisión del robot a través de internet.
+
+## 3.5 Metodología
+
+Metodología en ingeniería: Se llevó a cabo el desarrollo experimental usando la metodología Top-Down. Dicha metodología es ampliamente usada en proyectos de desarrollo en los cuales, a medida que se van alcanzando metas de desarrollo, se van generando nuevos problemas a solucionar.
+
+Metodología científica: Para este caso se tiene un planteamiento donde se plantea una hipótesis donde se plantea si el uso de un modelo más cercano al modelo real del robot se puede desarrollar utilizando técnicas de control con mejores prestaciones. Con ello se desarrollan experimentos para validar aproximaciones teóricas que permitirán validar dicha hipótesis.
