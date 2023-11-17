@@ -184,3 +184,11 @@ Se elaboraron unos bancos de pruebas para la obtención de los coeficientes a pa
 </p>
 
 La respuesta a esta caída libre amortiguada respondía a una dinámica de segundo orden con un coeficiente no lineal. Esta identificación permitió la obtención de los coeficientes hidrodinámicos.
+
+### 4.6.2 Péndulo
+
+Otro experimento realizado para la obtención de los coeficientes es el uso de otro banco de prueba basado en la caída libre de un péndulo. Con esta experimentación, se obtenían los valores de los coeficientes hidrodinámicos.
+
+IMAGEN FREE DECAY PÉNDULO
+
+La experimentación tenía la captura de datos basada en comunicar los valores de los sensores, capturarlos y almacenarlos usando ROS, para finalmente procesarlos utilizando Matlab.
