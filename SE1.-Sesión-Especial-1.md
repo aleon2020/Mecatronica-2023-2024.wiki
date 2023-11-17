@@ -33,3 +33,13 @@ Su definición no es exclusiva, por ejemplo, un ROV con un brazo es un UVMS.
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20UVMS.png?raw=true">
 </p>
+
+## 3.3 Justificación
+
+Todo está basado en la experiencia del grupo de investigación en lo referente a robots subacuáticos, donde se propuso un sistema robótico heterogéneo.
+
+Problemas en La manipulación de pequeños objetos y desplazamientos cortos.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Justificaci%C3%B3n.png?raw=true">
+</p>
