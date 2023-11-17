@@ -23,3 +23,13 @@ Tener cultivos en el agua puede permitir usar superficies donde tradicionalmente
 Ya hay propuestas para hacer uso de productos extraídos de cultivos bajo el agua con calidades elevadas para consumo humano.
 
 A los buzos les cuesta trabajar a mucha profundidad, además que son tareas repetitivas y de riesgo.
+
+## 3.2 Underwater Vehicle Manipulator System (UVMS)
+
+La necesidad de tener una plataforma robótica móvil subacuatica con capacidades de manipulación.
+
+Su definición no es exclusiva, por ejemplo, un ROV con un brazo es un UVMS.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20UVMS.png?raw=true">
+</p>
