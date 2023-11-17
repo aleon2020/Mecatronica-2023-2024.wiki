@@ -43,3 +43,15 @@ Problemas en La manipulación de pequeños objetos y desplazamientos cortos.
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Justificaci%C3%B3n.png?raw=true">
 </p>
+
+## 3.4 Objetivos
+
+* Diseño y construcción de un robot submarino y subactuado para tareas de manipulación y supervisión.
+
+* Obtención del modelo dinámico de un robot submarino subactuado para el análisis de estabilidad y controlabilidad con su posterior validación.
+
+* Diseño e implementación de estrategias de control de profundidad y orientación para un robot subactuado.
+
+* Diseño e implementación de estrategias de control para lograr agarrar objetos bajo el agua.
+
+* Implementar una estrategia de control y supervisión del robot a través de internet.
