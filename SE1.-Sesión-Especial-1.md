@@ -61,3 +61,17 @@ Problemas en La manipulación de pequeños objetos y desplazamientos cortos.
 Metodología en ingeniería: Se llevó a cabo el desarrollo experimental usando la metodología Top-Down. Dicha metodología es ampliamente usada en proyectos de desarrollo en los cuales, a medida que se van alcanzando metas de desarrollo, se van generando nuevos problemas a solucionar.
 
 Metodología científica: Para este caso se tiene un planteamiento donde se plantea una hipótesis donde se plantea si el uso de un modelo más cercano al modelo real del robot se puede desarrollar utilizando técnicas de control con mejores prestaciones. Con ello se desarrollan experimentos para validar aproximaciones teóricas que permitirán validar dicha hipótesis.
+
+# 4. Modelado
+
+## 4.1 Nomenclatura
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Nomenclatura%20(1).png?raw=true">
+</p>
+
+Para el caso de un robot con forma de dron, se definen unos sistemas de referencia y unos valores de los estados asociados a posiciones y velocidades referentes a un sistema de referencia dado (cuerpo - inercia).
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Nomenclatura%20(2).png?raw=true">
+</p>
