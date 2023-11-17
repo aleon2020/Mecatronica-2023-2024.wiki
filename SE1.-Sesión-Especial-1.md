@@ -224,3 +224,17 @@ La matriz de ubicación de los impulsores se conoce con otros nombres como Contr
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Matriz%20de%20Impulsores.png?raw=true">
 </p>
+
+## 4.9 Modelo matricial completo
+
+Se puede concentrar la información del modelo en una expresión matricial que contenga todos sus componentes.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Modelo%20Matricial%20Completo%20(1).png?raw=true">
+</p>
+
+Si se desea, se puede expresar de tal manera que este en función del sistema de referencia inercial.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Modelo%20Matricial%20Completo%20(2).png?raw=true">
+</p>
