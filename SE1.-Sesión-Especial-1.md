@@ -189,6 +189,8 @@ La respuesta a esta caída libre amortiguada respondía a una dinámica de segun
 
 Otro experimento realizado para la obtención de los coeficientes es el uso de otro banco de prueba basado en la caída libre de un péndulo. Con esta experimentación, se obtenían los valores de los coeficientes hidrodinámicos.
 
-IMAGEN FREE DECAY PÉNDULO
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Free%20Decay%20P%C3%A9ndulo.png?raw=true">
+</p>
 
 La experimentación tenía la captura de datos basada en comunicar los valores de los sensores, capturarlos y almacenarlos usando ROS, para finalmente procesarlos utilizando Matlab.
