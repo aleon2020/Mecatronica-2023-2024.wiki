@@ -174,3 +174,13 @@ El coeficiente de fricción viscoso genera unas no linealidades al ser un valor 
 ## 4.6 Obtención de coeficientes y Free Decay
 
 Para el proceso de obtención de coeficientes hidrodinámicos se hace una captura de datos con modelos a escala en dos tipos diferentes de experimentos y haciendo un ajuste a un modelo teórico aproximado, obteniendo así los coeficientes.
+
+### 4.6.1 Muelle
+
+Se elaboraron unos bancos de pruebas para la obtención de los coeficientes a partir de modelos a escala. Los bancos de pruebas estaban basados en experimentos de caída libre amortiguada. La posición del modelo a escala representaba una posición que era descrita por un modelo deseado, permitiendo hacer el proceso de identificación.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Free%20Decay%20Muelle.png?raw=true">
+</p>
+
+La respuesta a esta caída libre amortiguada respondía a una dinámica de segundo orden con un coeficiente no lineal. Esta identificación permitió la obtención de los coeficientes hidrodinámicos.
