@@ -93,14 +93,6 @@ Las matrices son matrices cuadradas de ceros de orden 3.
 
 La inversa de la matriz T tiene una singularidad en η cuando se cumple que:
 
-## 4.3 Cinemática de 6 grados de libertad
-
-La combinación de los elementos de posición y velocidad permiten tener una expresión que relacione los 6 grados de libertad.
-
-Las matrices son matrices cuadradas de ceros de orden 3.
-
-La inversa de la matriz T tiene una singularidad en η cuando se cumple que:
-
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Cinem%C3%A1tica%206%20GDL%20(1).png?raw=true">
 </p>
@@ -113,4 +105,38 @@ Una vez se tenga la representación en cuaterniones, se puede seguir con el desa
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Cinem%C3%A1tica%206%20GDL%20(2).png?raw=true">
+</p>
+
+## 4.4 Dinámica
+
+Para obtener los valores de las fuerzas se define la implicación de los valores de las velocidades longitudinales y las orientaciones respecto a los centros de masa.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Din%C3%A1mica%201%20(1).png?raw=true">
+</p>
+
+Se puede hacer una representación usando combinaciones de las velocidades del cuerpo.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Din%C3%A1mica%201%20(2).png?raw=true">
+</p>
+
+Para el caso de los pares también se puede generalizar de dicha manera.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Din%C3%A1mica%201%20(3).png?raw=true">
+</p>
+
+Se puede hacer la representación de fuerzas y pares en una forma canónica en la cual se agrupan valores de acuerdo a componentes de masa y de efecto Coriollis.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Din%C3%A1mica%202%20(1).png?raw=true">
+</p>
+
+La matriz de masas debe definirse positivamente.
+
+La matriz de Coriollis estará en función de parámetros de la matriz de masas.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Din%C3%A1mica%202%20(2).png?raw=true">
 </p>
