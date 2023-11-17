@@ -194,3 +194,21 @@ Otro experimento realizado para la obtención de los coeficientes es el uso de o
 </p>
 
 La experimentación tenía la captura de datos basada en comunicar los valores de los sensores, capturarlos y almacenarlos usando ROS, para finalmente procesarlos utilizando Matlab.
+
+## 4.7 Efectos gravitatorios
+
+Dentro de los efectos gravitatorios, el más llamativo es el del peso. Sin embargo, cuando el cuerpo está sumergido en un fluido, se genera otro efecto gravitatorio importante: la flotabilidad.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Efectos%20Gravitatorios%20(1).png?raw=true">
+</p>
+
+Una forma de generalizar estos efectos es a partir de la implicación que tienen en el punto de aplicación.
+
+com = centro de masa
+
+cob = centro de flotación
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Efectos%20Gravitatorios%20(2).png?raw=true">
+</p>
