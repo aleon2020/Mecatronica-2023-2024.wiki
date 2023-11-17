@@ -170,3 +170,7 @@ El coeficiente de fricción viscoso genera unas no linealidades al ser un valor 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Coeficientes%20Hidrodin%C3%A1micos%202%20(3).png?raw=true">
 </p>
+
+## 4.6 Obtención de coeficientes y Free Decay
+
+Para el proceso de obtención de coeficientes hidrodinámicos se hace una captura de datos con modelos a escala en dos tipos diferentes de experimentos y haciendo un ajuste a un modelo teórico aproximado, obteniendo así los coeficientes.
