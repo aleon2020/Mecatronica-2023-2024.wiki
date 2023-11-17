@@ -75,3 +75,12 @@ Para el caso de un robot con forma de dron, se definen unos sistemas de referenc
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Nomenclatura%20(2).png?raw=true">
 </p>
+
+## 4.2 Cinemática
+
+Para describir la cinemática de este sólido se hace el uso de la nomenclatura SNAME. Las posiciones y orientaciones están basadas en el sistema de referencia inercial, mientras que las velocidades están basadas en el sistema de referencia del cuerpo.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Cinem%C3%A1tica%20(1).png?raw=true">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Cinem%C3%A1tica%20(2).png?raw=true">
+</p>
