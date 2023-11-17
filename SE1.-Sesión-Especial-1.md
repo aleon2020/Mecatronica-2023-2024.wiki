@@ -11,3 +11,15 @@ Según D. M. Auslander, la mecatrónica es la aplicación de la toma de decision
 Según el IEEE, es la integración de la ingeniería mecánica con la electrónica y el control de una computadora inteligente en el diseño y fabricación de productos y procesos industriales.
 
 Según J.A. Rietdijk, es la combinación sinérgica de la ingeniería mecánica de precisión, control electrónico y los sistemas inteligentes en el diseño de productos y procesos de manufactura.
+
+# 3. Descripción UDrone
+
+## 3.1 Problema
+
+Existen territorios en el planeta en el cual las condiciones para el cultivo no son las ideales y su población pasa hambre, según datos del FAO.
+
+Tener cultivos en el agua puede permitir usar superficies donde tradicionalmente no se cultiva.
+
+Ya hay propuestas para hacer uso de productos extraídos de cultivos bajo el agua con calidades elevadas para consumo humano.
+
+A los buzos les cuesta trabajar a mucha profundidad, además que son tareas repetitivas y de riesgo.
