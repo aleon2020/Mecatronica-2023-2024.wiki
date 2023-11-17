@@ -84,3 +84,33 @@ Para describir la cinemática de este sólido se hace el uso de la nomenclatura 
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Cinem%C3%A1tica%20(1).png?raw=true">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Cinem%C3%A1tica%20(2).png?raw=true">
 </p>
+
+## 4.3 Cinemática de 6 grados de libertad
+
+La combinación de los elementos de posición y velocidad permiten tener una expresión que relacione los 6 grados de libertad.
+
+Las matrices son matrices cuadradas de ceros de orden 3.
+
+La inversa de la matriz T tiene una singularidad en η cuando se cumple que:
+
+## 4.3 Cinemática de 6 grados de libertad
+
+La combinación de los elementos de posición y velocidad permiten tener una expresión que relacione los 6 grados de libertad.
+
+Las matrices son matrices cuadradas de ceros de orden 3.
+
+La inversa de la matriz T tiene una singularidad en η cuando se cumple que:
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Cinem%C3%A1tica%206%20GDL%20(1).png?raw=true">
+</p>
+
+Al hacer uso de cuaterniones, la cinemática para 6 GDL se tiene que reescribir.
+
+Con esto se asegura que no se tengan singularidades, pero ahora la representación no queda de rango 6x6.
+
+Una vez se tenga la representación en cuaterniones, se puede seguir con el desarrollo normal del modelo.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Cinem%C3%A1tica%206%20GDL%20(2).png?raw=true">
+</p>
