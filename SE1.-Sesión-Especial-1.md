@@ -212,3 +212,15 @@ cob = centro de flotación
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Efectos%20Gravitatorios%20(2).png?raw=true">
 </p>
+
+## 4.8 Matriz de impulsores
+
+Permite relacionar la ubicación de impulsores con el sistema de referencia del robot.
+
+Relaciona los actuadores con parámetros geométricos del robot.
+
+La matriz de ubicación de los impulsores se conoce con otros nombres como Control Mixer o Thruster Allocation matrix.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%201/Imagen%20Matriz%20de%20Impulsores.png?raw=true">
+</p>
