@@ -65,3 +65,13 @@ Se eligió el PixHawk debido a que cuenta con software capaz de realizar las tar
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Autopiloto.png?raw=true">
 </p>
+
+## 3.3 Sensor de fugas y profundidad
+
+Para evitar tener fugas en los estancos, se ha elegido un sensor que tiene la capacidad de detectar las fugas desde 4 puntos diferentes. Dichas fugas se detectan generando continuidad en cada uno de los puntos de medición. La comunicación de la señal de fuga es enviada como un valor digital.
+
+EL sensor de profundidad elegido corresponde al sensor Bar30 de la empresa BlueRobotics. Este sensor cuenta con la capacidad de medir hasta 300 metros de profundidad con una resolución de 2 milímetros La información que enviá lo hace a través del protocolo i2C.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Sensor%20de%20Fugas%20y%20Profundidad.png?raw=true">
+</p>
