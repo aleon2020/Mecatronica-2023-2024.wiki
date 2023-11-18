@@ -22,3 +22,4 @@
 # ESPECIAL
 
 * [SE1. Sesión Especial 1](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/SE1.-Sesi%C3%B3n-Especial-1)
+* [SE2. Sesión Especial 2](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/SE2.-Sesi%C3%B3n-Especial-2)
