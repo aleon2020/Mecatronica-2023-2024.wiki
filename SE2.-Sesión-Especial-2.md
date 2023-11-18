@@ -43,3 +43,15 @@ Para la fabricación del robot, se usaron equipos que el grupo posee, como impre
 ## 2.5 Ensamblaje
 
 Teniendo todas las piezas, tanto las diseñadas como las adquiridas, se hace el ensamblaje de las mismas, obteniendo como tal la estructura base donde irán la electrónica y los actuadores.
+
+# 3. Diseño electrónico
+
+## 3.1 Ordenador a bordo
+
+Se ha planteado el uso de un esquema en donde un ordenador central distribuye datos y recopila información desde los sensores.
+
+Se ha usado a su vez una tarjeta de autopiloto, para la que se utilizó un sónar, cámaras, y un sensor de fugas y profundidad.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Ordenador%20a%20Bordo.png?raw=true">
+</p>
