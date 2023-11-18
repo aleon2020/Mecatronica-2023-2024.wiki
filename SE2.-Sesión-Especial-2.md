@@ -89,3 +89,15 @@ El rango de resolución podría llegar a dar resultados de 7.5 mm.
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Sonar.png?raw=true">
 </p>
+
+## 3.5 Cámaras RGB
+
+Se han elegido dos cámaras RGB para tener capacidad de visión desde el robot.
+
+Para la parte frontal se ha elegido una cámara marca Genius con resolución 1080p.
+
+Para la parte inferior se ha optado por una cámara web HP de resolución VGA (640x480).
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20C%C3%A1maras%20RGB.png?raw=true">
+</p>
