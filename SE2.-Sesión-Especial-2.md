@@ -75,3 +75,17 @@ EL sensor de profundidad elegido corresponde al sensor Bar30 de la empresa BlueR
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Sensor%20de%20Fugas%20y%20Profundidad.png?raw=true">
 </p>
+
+## 3.4 Sonar
+
+Se opto por un sónar de barrido lateral, que usa tecnología CHIRP centrada a 700 KHz. Este se puede conectar usando RS232/RS485.
+
+Puede medir en 360º hasta una distancia de 75 metros de longitud. La profundidad de trabajo supera los 750 metros.
+
+EL voltaje de operación comprende desde los 12 hasta los 48 VDC.
+
+El rango de resolución podría llegar a dar resultados de 7.5 mm.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Sonar.png?raw=true">
+</p>
