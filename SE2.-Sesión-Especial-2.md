@@ -111,3 +111,11 @@ Los impulsores seleccionados son los T200 de la empresa BlueRobotics. Estos impu
 </p>
 
 La relación del empuje y de la señal PWM es gestionada a nivel físico por la tarjeta del autopiloto, por lo que los impulsores reciben esta señal de control desde el autopiloto.
+
+## 3.7 Estructura de Potencia
+
+Esquema de conexiones de la estación en tierra del robot. Las dos líneas de potencia y una de datos. A la estación en tierra le llega una linea de 220 Voltios, ésta deriva la potencia a cada una de las fuentes de potencia, una de 12 y otra de 24 voltios, a su vez que da energía al router y a los dispositivos conectados para operar al robot.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Estructura%20de%20Potencia.png?raw=true">
+</p>
