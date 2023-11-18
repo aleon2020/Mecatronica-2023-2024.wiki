@@ -119,3 +119,21 @@ Esquema de conexiones de la estación en tierra del robot. Las dos líneas de po
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Estructura%20de%20Potencia.png?raw=true">
 </p>
+
+## 3.8 Pruebas del Prototipo
+
+Prototipo de UDRobot en diferentes escenarios:
+
+a) Con un gancho en la parte inferior
+b) vista lateral en una prueba
+c) vista lateral Con el propulsor en diferente orientación
+d) vista detallada del brazo que agarra una pelota
+e) una inmersión con un buzo
+f) llevar una botella con un gancho
+g) agarrar una planta
+h) agarrar una pelota
+i) agarrar una botella
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Pruebas%20del%20Prototipo.png?raw=true">
+</p>
