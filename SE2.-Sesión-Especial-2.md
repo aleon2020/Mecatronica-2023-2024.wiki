@@ -137,3 +137,7 @@ i) agarrar una botella
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Pruebas%20del%20Prototipo.png?raw=true">
 </p>
+
+## 3.9 Reconocimiento Autodesk
+
+Autodesk hizo un reconocimiento por llevar a cabo todo el sistema CAE, el cual contempla diseño, simulación y fabricación asistida por ordenador.
