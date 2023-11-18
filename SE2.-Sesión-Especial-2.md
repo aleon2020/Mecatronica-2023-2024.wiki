@@ -3,3 +3,15 @@
 En este conjunto de cuatro sesiones impartidas por el profesor Juan Sebastian Cely Gutiérrez, se nos ha hecho una presentación sobre un proyecto de la vida real que él mismo ha realizado, en el cual ha utilizado conceptos y técnicas de Mecatrónica para llevarlo a cabo.
 
 En esta página de la wiki se encuentra un resumen de lo visto durante esta primera sesión, cuyo contenido viene completo en las diapositivas 'Mecatrónica en un Proyecto Real (Sesión 2).pdf', dentro del directorio 'Sesión Especial 2 Mecatrónica' de este repositorio de Github.
+
+# 2. Diseño mecánico
+
+## 2.1 Material, geometría y forma
+
+Se ha optado por un diseño de tipo modular, ya que se plantea poder añadir nuevos elementos en la estructura base. Es por eso que cada módulo está compuesto por un nuevo submodulo de un diseño fabricado por CNC.
+
+El material elegido para este caso es PVC-U (Cloruro de Polivinilo), presentado en planchas de diferente grosor. Para el caso particular se eligieron planchas de 1 cm de grosor, lo que facilitó el diseño y la fabricación de las piezas. La unión entre los diferentes elementos es a través de tornillos de acero inoxidable DIN 912.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Material,%20Geometr%C3%ADa%20y%20Forma.png?raw=true">
+</p>
