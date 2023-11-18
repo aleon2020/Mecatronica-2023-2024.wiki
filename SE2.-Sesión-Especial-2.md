@@ -39,3 +39,7 @@ Para ello se ha concebido la idea de poder reorientar los impulsores a convenien
 ## 2.4 Fabricación
 
 Para la fabricación del robot, se usaron equipos que el grupo posee, como impresoras 3D y una Fresadora CNC. El uso de estos equipos reduce los costes de fabricación del prototipo.
+
+## 2.5 Ensamblaje
+
+Teniendo todas las piezas, tanto las diseñadas como las adquiridas, se hace el ensamblaje de las mismas, obteniendo como tal la estructura base donde irán la electrónica y los actuadores.
