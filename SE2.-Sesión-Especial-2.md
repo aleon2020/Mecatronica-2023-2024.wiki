@@ -25,3 +25,13 @@ Los accesorios ofrecidos para estos dispositivos varían desde las tapas, que pu
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Elementos%20Prefabricados.png?raw=true">
 </p>
+
+## 2.3 Diseño estructural
+
+Es cierto que la fuerza para el desplazamiento la van a ejercer impulsores. La orientación de los impulsores puede contribuir en mayor o menor medida a otro tipo de desplazamientos debido a la cinemática del cuerpo sumergido.
+
+Para ello se ha concebido la idea de poder reorientar los impulsores a conveniencia de la aplicación. Para tal fin se propone un punto de articulación que se encuentra fijo en función de 5 diferentes inclinaciones elegidas para los impulsores.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Dise%C3%B1o%20Estructural.png?raw=true">
+</p>
