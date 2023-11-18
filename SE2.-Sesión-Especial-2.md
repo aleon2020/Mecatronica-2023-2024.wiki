@@ -101,3 +101,13 @@ Para la parte inferior se ha optado por una cámara web HP de resolución VGA (6
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20C%C3%A1maras%20RGB.png?raw=true">
 </p>
+
+## 3.6 Thrusters
+
+Los impulsores seleccionados son los T200 de la empresa BlueRobotics. Estos impulsores se encuentran caracterizados por el fabricante y permiten tener la relación entre una señal de PWM y el empuje que realizan. Está relación tendrá que estar programa en el sistema de control del robot.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Thrusters.png?raw=true">
+</p>
+
+La relación del empuje y de la señal PWM es gestionada a nivel físico por la tarjeta del autopiloto, por lo que los impulsores reciben esta señal de control desde el autopiloto.
