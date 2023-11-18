@@ -15,3 +15,13 @@ El material elegido para este caso es PVC-U (Cloruro de Polivinilo), presentado 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Material,%20Geometr%C3%ADa%20y%20Forma.png?raw=true">
 </p>
+
+## 2.2 Elementos prefabricados
+
+Para los estancos, donde va a ir alojada la mayor cantidad de electrónica del robot, se ha optado por dispositivos de la empresa BlueRobotics. Dichos elementos cuentan con todos los accesorios para poder interconectar elementos a través de los penetradores de sus tapas. La profundidad garantizada es de 150 metros.
+
+Los accesorios ofrecidos para estos dispositivos varían desde las tapas, que pueden ser en acrílico o en aluminio. Los soportes toroidales garantizan que la estanqueidad y los penetradores pueden ser de varios tipos.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Elementos%20Prefabricados.png?raw=true">
+</p>
