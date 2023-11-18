@@ -35,3 +35,7 @@ Para ello se ha concebido la idea de poder reorientar los impulsores a convenien
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Dise%C3%B1o%20Estructural.png?raw=true">
 </p>
+
+## 2.4 Fabricación
+
+Para la fabricación del robot, se usaron equipos que el grupo posee, como impresoras 3D y una Fresadora CNC. El uso de estos equipos reduce los costes de fabricación del prototipo.
