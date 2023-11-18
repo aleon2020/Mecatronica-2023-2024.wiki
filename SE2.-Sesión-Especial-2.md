@@ -55,3 +55,13 @@ Se ha usado a su vez una tarjeta de autopiloto, para la que se utilizó un sóna
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Ordenador%20a%20Bordo.png?raw=true">
 </p>
+
+## 3.2 Autopiloto
+
+Para este caso se requería una tarjeta que fuese capaz de gestionar las señales provenientes de la IMU y enviar información a los actuadores, o en su defecto una señal de control.
+
+Se eligió el PixHawk debido a que cuenta con software capaz de realizar las tareas requeridas, además de tener las interfaces necesarias para poder conectar la mayor cantidad de dispositivos presentes en la arquitectura propuesta.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Autopiloto.png?raw=true">
+</p>
