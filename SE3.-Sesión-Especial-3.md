@@ -37,3 +37,13 @@ El valor de la fuerza ejercida por el cilindro de salida es medido por una celda
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Testbench%20y%20Validaci%C3%B3n.png?raw=true">
 </p>
+
+## 2.4 Identificación del sistema
+
+El proceso de identificación se baso no solo en los desplazamientos de salida respecto a los de entrada, sino en la relación entre el desplazamiento en la entrada y la fuerza que se realiza en la salida.
+
+El sistema identificado es un sistema de segundo orden con sobreimpulso que fue controlado con un controlador del tipo PD.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Identificaci%C3%B3n%20del%20Sistema.png?raw=true">
+</p>
