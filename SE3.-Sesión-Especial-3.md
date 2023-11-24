@@ -47,3 +47,13 @@ El sistema identificado es un sistema de segundo orden con sobreimpulso que fue 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Identificaci%C3%B3n%20del%20Sistema.png?raw=true">
 </p>
+
+## 2.5 Resultado y análisis
+
+Encontramos que los movimientos de los motores eléctricos podían desplazar el aceite en las lineas hidráulicas y así transferir la potencia mecánica al actuador distante.
+
+Esto nos abrió la posibilidad de proponer esta metodología como una nueva forma de transferir potencia en mecanismos bajo el agua.
+
+El poseer 2 grados de libertad más la garra era sobredimensionado, por lo que se tenía que reducir un grado para el sistema final.
+
+Las burbujas en las lineas hidráulicas generan pérdidas de potencia ya que el aire en ellas es compresible, además que éstas tienen que garantizar un sellado hidráulico, y si es posible contar con acumuladores en cada línea.
