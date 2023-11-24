@@ -137,3 +137,15 @@ e) Brazo y garra antes de ser instalados en el robot.
 Se logro hacer la implementación en el robot. Esto requirió insertar en el tubo dedicado a la tecnología del brazo, toda la electrónica y los sistemas de transmisión de potencia.
 
 El sistema permitía hacer los desplazamientos proyectados, lo que permitiría hacer la puesta en marcha de las pruebas en el tanque.
+
+# 3. Sistema de control
+
+## 3.1 Definición de pruebas
+
+Como un esquema general se planteó hacer un controlador desacoplado, ya que cada uno de los subsistemas obtenidos lo permite.
+
+Para el caso del control geométrico la implementación se hace solo en dos subsistemas.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Definici%C3%B3n%20de%20Pruebas.png?raw=true">
+</p>
