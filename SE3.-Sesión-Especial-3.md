@@ -243,3 +243,21 @@ El esquema no necesita modelos desacoplados, generalmente sólo basta con unos p
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Control%20Geom%C3%A9trico%20(4).png?raw=true">
 </p>
+
+## 3.7 Errores
+
+En la primera tabla se pueden visualizar los errores generados por las pruebas de perturbación del sistema.
+
+Esta prueba logra determinar la robustez respecto a otros controladores probados en los experimentos.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Errores%20(1).png?raw=true">
+</p>
+
+En la segunda tabla están visibles los resultados para el seguimiento de trayectorias. 
+
+Los valores aquí visualizados permiten inferir que tan capaz es el robot, usando cada uno de los controles, de seguir unos valores para cada coordenada asignada al mismo.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Errores%20(2).png?raw=true">
+</p>
