@@ -213,3 +213,33 @@ El controlador tiene que cambiar su estructura de acuerdo a la fase en la que se
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Sliding%20Mode%20Control%20(3).png?raw=true">
 </p>
+
+## 3.6 Control geométrico
+
+La formulación del control geométrico se basa en la proyección de un vector deseado de orientación al ser comparado con el vector actual del robot.
+
+Esta comparación se puede hacer de forma directa.
+
+Para hacer la transformación se usa el operador hat (^) y el operador vee (⋁), que son algunos de los operadores más usados en el álgebra geométrica.
+
+La formulación del controlador está dada por la obtención de la proyección de la orientación del robot.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Control%20Geom%C3%A9trico%20(1).png?raw=true">
+</p>
+
+Con esto, se puede representar un esquema de controlador aproximado.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Control%20Geom%C3%A9trico%20(2).png?raw=true">
+</p>
+
+El esquema no necesita modelos desacoplados, generalmente sólo basta con unos parámetros del sistema.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Control%20Geom%C3%A9trico%20(3).png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Control%20Geom%C3%A9trico%20(4).png?raw=true">
+</p>
