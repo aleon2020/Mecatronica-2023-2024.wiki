@@ -149,3 +149,9 @@ Para el caso del control geométrico la implementación se hace solo en dos subs
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Definici%C3%B3n%20de%20Pruebas.png?raw=true">
 </p>
+
+## 3.2 Metodología
+
+Se plantearon dos metodologías para validar cada controlador: Una referente a la reacción frente a perturbación, y otra referente a la capacidad seguir una trayectoria en cada estado.
+
+A su vez, cada metodología consistía en 3 pasos (inicio, ejecución y fin), cada uno con tiempos delimitados.
