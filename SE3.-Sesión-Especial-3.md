@@ -23,3 +23,17 @@ Se ha propuesto un sistema donde un motor eléctrico de desplazamiento lineal tr
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Sistema%20Propuesto.png?raw=true">
 </p>
+
+## 2.3 Testbench y validación
+
+Se propuso como plataforma de validación un esquema donde los cilindros están conectados por dos lineas hidráulicas.
+
+Un motor de desplazamiento longitudinal transfiere el movimiento al cilindro de entrada, donde un sensor de longitud mide el desplazamiento del vástago del cilindro de salida, y que a su vez dicho motor contacta con una celda de carga para medir la fuerza.
+
+El motor es gestionado por una tarjeta Arduino que envía señales a un driver propio del motor a pasos.
+
+El valor de la fuerza ejercida por el cilindro de salida es medido por una celda de carga que se mide usando una tarjeta de adquisición de voltaje diferencial, que está conectada a una MyRio de Ni, la cual es visualizada en Labview.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Testbench%20y%20Validaci%C3%B3n.png?raw=true">
+</p>
