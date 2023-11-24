@@ -131,3 +131,9 @@ e) Brazo y garra antes de ser instalados en el robot.
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Fabricaci%C3%B3n%20y%20Montaje.png?raw=true">
 </p>
+
+## 2.13 Validación
+
+Se logro hacer la implementación en el robot. Esto requirió insertar en el tubo dedicado a la tecnología del brazo, toda la electrónica y los sistemas de transmisión de potencia.
+
+El sistema permitía hacer los desplazamientos proyectados, lo que permitiría hacer la puesta en marcha de las pruebas en el tanque.
