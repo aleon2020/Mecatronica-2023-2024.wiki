@@ -166,9 +166,13 @@ Este controlador no es aplicable a modelos con efectos cruzados.
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Acceleration%20Feedback%20Controller%20(1).png?raw=true">
 </p>
 
+Estas gráficas representan los resultados para lograr la estabilidad del Acceleration Feedback Controller, tanto en profundidad como en orientación:
+
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Acceleration%20Feedback%20Controller%20(2).png?raw=true">
 </p>
+
+Mientras que estas gráficas muestran los resultados para lograr un seguimiento correcto del Acceleration Feedback Controller, tanto en profundidad como en orientación:
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Acceleration%20Feedback%20Controller%20(3).png?raw=true">
@@ -186,9 +190,13 @@ La convergencia del controlador se evalúa por el teorema de Barbalat.
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Feedback%20Linearization%20Controller%20(1).png?raw=true">
 </p>
 
+Estas gráficas representan los resultados para lograr la estabilidad del Feedback Linearization Controller, tanto en profundidad como en orientación:
+
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Feedback%20Linearization%20Controller%20(2).png?raw=true">
 </p>
+
+Mientras que estas gráficas muestran los resultados para lograr un seguimiento correcto del Feedback Linearization Controller, tanto en profundidad como en orientación:
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Feedback%20Linearization%20Controller%20(3).png?raw=true">
@@ -206,9 +214,13 @@ El controlador tiene que cambiar su estructura de acuerdo a la fase en la que se
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Sliding%20Mode%20Control%20(1).png?raw=true">
 </p>
 
+Estas gráficas representan los resultados para lograr la estabilidad del Sliding Mode Control, tanto en profundidad como en orientación:
+
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Sliding%20Mode%20Control%20(2).png?raw=true">
 </p>
+
+Mientras que estas gráficas muestran los resultados para lograr un seguimiento correcto del Sliding Mode Control, tanto en profundidad como en orientación:
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Sliding%20Mode%20Control%20(3).png?raw=true">
@@ -236,9 +248,13 @@ Con esto, se puede representar un esquema de controlador aproximado.
 
 El esquema no necesita modelos desacoplados, generalmente sólo basta con unos parámetros del sistema.
 
+Estas gráficas representan los resultados para lograr la estabilidad del control geométrico, tanto en profundidad como en orientación:
+
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Control%20Geom%C3%A9trico%20(3).png?raw=true">
 </p>
+
+Mientras que estas gráficas muestran los resultados para lograr un seguimiento correcto del control geométrico, tanto en profundidad como en orientación:
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Control%20Geom%C3%A9trico%20(4).png?raw=true">
