@@ -67,3 +67,15 @@ Aunque el sistema conserva cierta similitud con los que suelen usar los sistemas
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Patente.png?raw=true">
 </p>
+
+## 2.7 Dimensionamiento
+
+Las longitudes se eligieron de acuerdo a un dimensionamiento realizado en el software Geogebra. Con ello se realizaron varias pruebas respecto a los ángulos y longitudes requeridas.
+
+Las diferentes configuraciones de longitudes permitían elegir unas longitudes que satisfacen lo deseado en términos de operatividad.
+
+Este dimensionamiento solo permite elegir unas distancias y visualizar unos ángulos, pero en ningún momento es posible determinar fuerzas.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Dimensionamiento.png?raw=true">
+</p>
