@@ -79,3 +79,11 @@ Este dimensionamiento solo permite elegir unas distancias y visualizar unos áng
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Dimensionamiento.png?raw=true">
 </p>
+
+## 2.8 Dinámica del mecanismo
+
+Para realizar el diseño geométrico del brazo, se optó por hacer una simulación dinámica y así dimensionar los motores. Dicha simulación se realizo con el componente dinámico de Inventor Autodesk.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Din%C3%A1mica%20del%20Mecanismo.png?raw=true">
+</p>
