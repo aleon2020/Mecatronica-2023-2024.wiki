@@ -87,3 +87,13 @@ Para realizar el diseño geométrico del brazo, se optó por hacer una simulaci�
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Din%C3%A1mica%20del%20Mecanismo.png?raw=true">
 </p>
+
+## 2.9 Selección de motores
+
+La selección de motores estuvo basada en los valores más elevados del par que debería realizar cada una de las articulaciones en el modelo dinámico aproximado.
+
+Para obtener los valores más elevados se puede realizar de varias formas, siendo la de movimientos en situaciones extremos la usada para este caso. No es válido contemplar sólo los valores estáticos.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Selecci%C3%B3n%20de%20Motores.png?raw=true">
+</p>
