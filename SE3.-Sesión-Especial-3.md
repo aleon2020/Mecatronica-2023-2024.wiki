@@ -103,6 +103,15 @@ Para obtener los valores más elevados se puede realizar de varias formas, siend
 Para este caso el diseño propuesto estuvo restringido a los valores estimados en la simulación dinámica. Sin embargo, fue un proceso iterativo con minimas correcciones.
 
 Los valores de la longitud de cada uno de los eslabones de la garra fueron pensados para que pudiera agarrar una esfera de 8 cm de diámetro, el cual es un valor que coincide con los estándares de la ergonomía.
+
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Dise%C3%B1o%20Mec%C3%A1nico.png?raw=true">
+</p>
+
+## 2.11 Diseño electrónico
+
+A continuación se muestra un esquema donde se visualiza qué componentes se encuentran dentro del cilindro de manipulación y cuáles se encuentran en el exterior del robot.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Dise%C3%B1o%20Electr%C3%B3nico.png?raw=true">
 </p>
