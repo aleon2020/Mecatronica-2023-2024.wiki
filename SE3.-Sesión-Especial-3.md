@@ -173,3 +173,23 @@ Este controlador no es aplicable a modelos con efectos cruzados.
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Acceleration%20Feedback%20Controller%20(3).png?raw=true">
 </p>
+
+## 3.4 Feedback Linearization Controller
+
+Denominado como el control por realimentación de la linealización, también conocido en la robótica como el control de par calculado.
+
+Teniendo el modelo en una forma canónicamente controlable, se desea llevar la derivada del estado de mayor orden a una dinámica deseada.
+
+La convergencia del controlador se evalúa por el teorema de Barbalat.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Feedback%20Linearization%20Controller%20(1).png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Feedback%20Linearization%20Controller%20(2).png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Feedback%20Linearization%20Controller%20(3).png?raw=true">
+</p>
