@@ -193,3 +193,23 @@ La convergencia del controlador se evalúa por el teorema de Barbalat.
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Feedback%20Linearization%20Controller%20(3).png?raw=true">
 </p>
+
+## 3.5 Sliding Mode Control
+
+Controlador ampliamente usado en sistemas no lineales.
+
+Su funcionamiento se basa en llevar la dinámica del sistema a una representación geométrica conocida desde una superficie de deslizamiento.
+
+El controlador tiene que cambiar su estructura de acuerdo a la fase en la que se encuentre.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Sliding%20Mode%20Control%20(1).png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Sliding%20Mode%20Control%20(2).png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Sliding%20Mode%20Control%20(3).png?raw=true">
+</p>
