@@ -155,3 +155,21 @@ Para el caso del control geométrico la implementación se hace solo en dos subs
 Se plantearon dos metodologías para validar cada controlador: Una referente a la reacción frente a perturbación, y otra referente a la capacidad seguir una trayectoria en cada estado.
 
 A su vez, cada metodología consistía en 3 pasos (inicio, ejecución y fin), cada uno con tiempos delimitados.
+
+## 3.3 Acceleration Feedback Controller
+
+El controlador por realimentación de la aceleración consiste en un controlador PD con una realimentación de aceleración y una compensación de la entrada.
+
+Este controlador no es aplicable a modelos con efectos cruzados.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Acceleration%20Feedback%20Controller%20(1).png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Acceleration%20Feedback%20Controller%20(2).png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Acceleration%20Feedback%20Controller%20(3).png?raw=true">
+</p>
