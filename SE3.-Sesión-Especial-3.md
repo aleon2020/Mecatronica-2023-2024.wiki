@@ -15,3 +15,11 @@ Es por esta razón que la transferencia de potencia en este caso se debería de 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Problemas%20de%20Transferencia%20de%20Potencia.png?raw=true">
 </p>
+
+## 2.2 Sistema propuesto
+
+Se ha propuesto un sistema donde un motor eléctrico de desplazamiento lineal transfiera la potencia a un actuador hidráulico, donde el desplazamiento del fluido no comprensible se vea reflejado en un actuador hidráulico conectado al otro lado del conducto de aceite, donde dicho actuador está ejerciendo un movimiento a una carga previamente configurada.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Sistema%20Propuesto.png?raw=true">
+</p>
