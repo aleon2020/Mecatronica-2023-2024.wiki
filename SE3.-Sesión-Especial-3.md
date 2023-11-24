@@ -57,3 +57,13 @@ Esto nos abrió la posibilidad de proponer esta metodología como una nueva form
 El poseer 2 grados de libertad más la garra era sobredimensionado, por lo que se tenía que reducir un grado para el sistema final.
 
 Las burbujas en las lineas hidráulicas generan pérdidas de potencia ya que el aire en ellas es compresible, además que éstas tienen que garantizar un sellado hidráulico, y si es posible contar con acumuladores en cada línea.
+
+## 2.6 Patente
+
+En vista que se evidenció la utilidad del sistema propuesto para ser utilizado en condiciones subacuaticas, se propuso hacer una patente para así proteger la nueva creación.
+
+Aunque el sistema conserva cierta similitud con los que suelen usar los sistemas de las grúas o de las máquinas de la construcción, la ventaja es que no se requiere un sistema que garantice la presión en la linea hidráulica.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Patente.png?raw=true">
+</p>
