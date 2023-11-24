@@ -115,3 +115,19 @@ A continuación se muestra un esquema donde se visualiza qué componentes se enc
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Dise%C3%B1o%20Electr%C3%B3nico.png?raw=true">
 </p>
+
+## 2.12 Fabricación y montaje
+
+a) Vista superior del cilindro principal.
+
+b) Vista inferior del cilindro principal.
+
+c) Vista superior del cilindro de manipulación.
+
+d) Vista lateral del cilindro de manipulación.
+
+e) Brazo y garra antes de ser instalados en el robot.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Fabricaci%C3%B3n%20y%20Montaje.png?raw=true">
+</p>
