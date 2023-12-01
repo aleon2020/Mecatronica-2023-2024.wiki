@@ -73,3 +73,23 @@ Para lograr este proceso, se determinó dejar el brazo como un agente independie
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Casos%20de%20Uso%20(2).png?raw=true">
 </p>
+
+# 3. Validaciones
+
+## 3.1 Usando un gancho
+
+Se hizo una aproximación del uso de un gancho para recoger la botella en la piscina del laboratorio. Para ello, la metodología utilizada contemplaba tres escenarios:
+
+a) El robot desde una posición de estabilidad.
+
+b) Se hace una aproximación usando un mando para controlar el robot, donde la realimentación al piloto es visual por cámaras a bordo.
+
+c) Se pilota el robot de tal manera que se pueda hacer un recorrido con la botella como carga.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Usando%20un%20Gancho%20(1).png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Usando%20un%20Gancho%20(2).png?raw=true">
+</p>
