@@ -88,8 +88,23 @@ c) Se pilota el robot de tal manera que se pueda hacer un recorrido con la botel
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Usando%20un%20Gancho%20(1).png?raw=true">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Usando%20un%20Gancho%20(2).png?raw=true">
 </p>
 
+## 3.2 Agarrar objetos con la garra
+
+Al hace uso de la garra, la geometría de los objetos a recoger es más amplia.
+
+El experimento consistió en cuatro etapas:
+
+1) El robot estabilizado.
+
+2) Aproximación y captura del objeto con la garra usando realimentación visual con las cámaras a bordo para el piloto.
+
+3) Elevación del robot a una profundidad prudente.
+
+4) Liberación del objeto.
+
 <p align="center">
-  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Usando%20un%20Gancho%20(2).png?raw=true">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Agarrar%20Objetos%20con%20la%20Garra.png?raw=true">
 </p>
