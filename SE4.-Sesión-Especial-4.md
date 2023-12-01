@@ -39,3 +39,13 @@ Para conectarse a la red de ROS se usaron diferentes conexiones a través de “
 ## 2.4 Operación del robot
 
 La puesta en marcha del robot podía realizarse a través de la terminal, y usando los componentes de control de Simulink. Esto permitía controlar al agente desde un elemento externo de ROS.
+
+## 2.5 Simulación numérica
+
+Para determinados casos, el conocimiento del comportamiento dinámico a partir de simulación numérica permite hacer un análisis sin la suficiente carga computacional que requiere una simulación con componentes gráficos.
+
+En este caso, se hace el análisis de diversos modelos propuestos para hacer el análisis dinámico del comportamiento del robot en el agua. Estos modelos permitían proponer esquemas de control que no son propiamente conocidos sin el modelo dinámico.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Simulaci%C3%B3n%20Num%C3%A9rica.png?raw=true">
+</p>
