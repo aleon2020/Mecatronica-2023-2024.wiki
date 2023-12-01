@@ -53,3 +53,23 @@ En este caso, se hace el análisis de diversos modelos propuestos para hacer el 
 ## 2.6 Interfaz web
 
 Aunque el robot puede ser controlado desde la terminal, se ha diseñado una interfaz web que permite hacer una interacción gráfica con el robot. Esto es posible haciendo uso de un brigde de ROS para la conexión web.
+
+## 2.7 Casos de uso
+
+Para el de la web App se puede interactuar con el robot en diversos modos. Su estructura está dividida en cuatro paquetes básicos y un paquete especial de configuración.
+
+Desde la página web se pueden hacer validaciones básicas de funcionamiento, como el accionamiento del comportamiento del robot.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Casos%20de%20Uso%20(1).png?raw=true">
+</p>
+
+La interacción con la garra también es posible con el usuario.
+
+El robot por sí solo no puede accionar la garra. El usuario tiene la potestad de abrir o cerrar la garra y de bajar o subir el brazo.
+
+Para lograr este proceso, se determinó dejar el brazo como un agente independiente, el cual tiene una estructura de software diferente.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Casos%20de%20Uso%20(2).png?raw=true">
+</p>
