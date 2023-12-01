@@ -1,6 +1,6 @@
 # 1. Conceptos vistos durante la clase (15-11-2023)
 
-En este conjunto de cuatro sesiones impartidas por el profesor Juan Sebastian Cely Gutiérrez, se nos ha hecho una presentación sobre un proyecto de la vida real que él mismo ha realizado, en el cual ha utilizado conceptos y técnicas de Mecatrónica para llevarlo a cabo.
+En este conjunto de cuatro sesiones impartidas por el profesor Juan Sebastian Cely Gutiérrez, se nos ha hecho una presentación sobre un proyecto que él mismo ha realizado, en el cual ha utilizado conceptos y técnicas de Mecatrónica para llevarlo a cabo.
 
 En esta página de la wiki se encuentra un resumen de lo visto durante esta segunda sesión, cuyo contenido viene completo en las diapositivas 'Mecatrónica en un Proyecto Real (Sesión 2).pdf', dentro del directorio 'Sesión Especial 2' de este repositorio de Github.
 
@@ -48,7 +48,7 @@ Teniendo todas las piezas, tanto las diseñadas como las adquiridas, se hace el 
 
 ## 3.1 Ordenador a bordo
 
-Se ha planteado el uso de un esquema en donde un ordenador central distribuye datos y recopila información desde los sensores.
+Se ha planteado el uso de un esquema donde un ordenador central distribuye datos y recopila información desde los sensores.
 
 Se ha usado a su vez una tarjeta de autopiloto, para la que se utilizó un sónar, cámaras, y un sensor de fugas y profundidad.
 
@@ -58,7 +58,7 @@ Se ha usado a su vez una tarjeta de autopiloto, para la que se utilizó un sóna
 
 ## 3.2 Autopiloto
 
-Para este caso se requería una tarjeta que fuese capaz de gestionar las señales provenientes de la IMU y enviar información a los actuadores, o en su defecto una señal de control.
+Para este caso se requería una tarjeta que fuese capaz de gestionar las señales provenientes de la IMU y enviar información a los actuadores, o en su defecto, una señal de control.
 
 Se eligió el PixHawk debido a que cuenta con software capaz de realizar las tareas requeridas, además de tener las interfaces necesarias para poder conectar la mayor cantidad de dispositivos presentes en la arquitectura propuesta.
 
@@ -70,17 +70,17 @@ Se eligió el PixHawk debido a que cuenta con software capaz de realizar las tar
 
 Para evitar tener fugas en los estancos, se ha elegido un sensor que tiene la capacidad de detectar las fugas desde 4 puntos diferentes. Dichas fugas se detectan generando continuidad en cada uno de los puntos de medición. La comunicación de la señal de fuga es enviada como un valor digital.
 
-EL sensor de profundidad elegido corresponde al sensor Bar30 de la empresa BlueRobotics. Este sensor cuenta con la capacidad de medir hasta 300 metros de profundidad con una resolución de 2 milímetros La información que enviá lo hace a través del protocolo i2C.
+EL sensor de profundidad elegido corresponde al sensor Bar30 de la empresa BlueRobotics. Este sensor cuenta con la capacidad de medir hasta 300 metros de profundidad con una resolución de 2 milímetros La información se envía a través del protocolo I2C.
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Sensor%20de%20Fugas%20y%20Profundidad.png?raw=true">
 </p>
 
-## 3.4 Sonar
+## 3.4 Sónar
 
-Se opto por un sónar de barrido lateral, que usa tecnología CHIRP centrada a 700 KHz. Este se puede conectar usando RS232/RS485.
+Se optó por un sónar de barrido lateral, que usa tecnología CHIRP centrada a 700 KHz. Este se puede conectar usando RS232/RS485.
 
-Puede medir en 360º hasta una distancia de 75 metros de longitud. La profundidad de trabajo supera los 750 metros.
+Puede medir en 360° hasta una distancia de 75 metros de longitud. La profundidad de trabajo supera los 750 metros.
 
 EL voltaje de operación comprende desde los 12 hasta los 48 VDC.
 
@@ -114,7 +114,7 @@ La relación del empuje y de la señal PWM es gestionada a nivel físico por la 
 
 ## 3.7 Estructura de Potencia
 
-Esquema de conexiones de la estación en tierra del robot. Las dos líneas de potencia y una de datos. A la estación en tierra le llega una linea de 220 Voltios, ésta deriva la potencia a cada una de las fuentes de potencia, una de 12 y otra de 24 voltios, a su vez que da energía al router y a los dispositivos conectados para operar al robot.
+Esquema de conexiones de la estación en tierra del robot. Las dos líneas de potencia y una de datos. A la estación en tierra le llega una linea de 220 voltios, ésta deriva la potencia a cada una de las fuentes de potencia, una de 12 y otra de 24 voltios, a su vez que da energía al router y a los dispositivos conectados para operar al robot.
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Estructura%20de%20Potencia.png?raw=true">
@@ -124,15 +124,15 @@ Esquema de conexiones de la estación en tierra del robot. Las dos líneas de po
 
 Prototipo de UDRobot en diferentes escenarios:
 
-a) Con un gancho en la parte inferior
-b) vista lateral en una prueba
-c) vista lateral Con el propulsor en diferente orientación
-d) vista detallada del brazo que agarra una pelota
-e) una inmersión con un buzo
-f) llevar una botella con un gancho
-g) agarrar una planta
-h) agarrar una pelota
-i) agarrar una botella
+a) Con un gancho en la parte inferior.
+b) Vista lateral en una prueba.
+c) Vista lateral Con el propulsor en diferente orientación.
+d) Vista detallada del brazo que agarra una pelota.
+e) Una inmersión con un buzo.
+f) Llevar una botella con un gancho.
+g) Agarrar una planta.
+h)Aagarrar una pelota.
+i) Agarrar una botella.
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%202/Imagen%20Pruebas%20del%20Prototipo.png?raw=true">
