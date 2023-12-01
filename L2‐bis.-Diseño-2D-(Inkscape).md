@@ -122,9 +122,9 @@ A continuación adjunto una captura en la que se muestra mi solución a este eje
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Pr%C3%A1ctica%203:%20Dise%C3%B1o%202D%20(Inkscape)/Soluci%C3%B3n%20Reto%2011%20(captura).png?raw=true/">
 </p>
 
-## 3.12 Ejercicio 12: Calcando a Peper
+## 3.12 Ejercicio 12: Calcando a Pepper
 
-En este reto se propone dibujar al robot Peper, usando la técnica de calcado.
+En este reto se propone dibujar al robot Pepper, usando la técnica de calcado.
 
 A continuación adjunto una captura en la que se muestra mi solución a este ejercicio, junto a la proporcionada en el enunciado como comparativa entre una y otra (fichero 'Solución Reto 12.svg'):
 
