@@ -114,3 +114,9 @@ El experimento consistió en cuatro etapas:
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Agarrando%20una%20Esfera.png?raw=true">
 </p>
+
+## 3.4 Agarrando una botella
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Agarrando%20una%20Botella.png?raw=true">
+</p>
