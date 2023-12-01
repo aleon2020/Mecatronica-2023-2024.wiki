@@ -126,3 +126,15 @@ El experimento consistió en cuatro etapas:
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Agarrando%20una%20Planta.png?raw=true">
 </p>
+
+## 3.6 Trabajos futuros
+
+Dotarles de mejores y mayores capacidades de movilidad, por ejemplo, implementándole patas al robot. Este trabajo está inscrito en el proyecto LegSub PGC2018-095939-B-I00.
+
+A partir del desarrollo de esta tesis se desarrollan dos grandes áreas, donde se pueden concentrar esfuerzos:
+
+La primera consiste en mejorar los componentes técnicos que generaron conflictos y se detectaron en las pruebas de manipulación (electrónica de potencia, fuentes de alimentación, señales sensoriales y capacidad de cómputo).
+
+La segunda consiste en el manejo del tipo de controladores para éstas aplicaciones que puedan realizar trayectorias óptimas (estabilidad, robustez Y tiempos de estabilización).
+
+Teniendo mejores estrategias de control, se puede plantear la generación óptima de trayectorias a partir del uso eficiente basado en el modelo, teniendo en cuenta estados de orden superior.
