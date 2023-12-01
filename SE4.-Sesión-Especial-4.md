@@ -15,3 +15,15 @@ Algunos elementos como los sensores y la comunicación con el autopiloto tienen 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Estructura%20Interna.png?raw=true">
 </p>
+
+## 2.2 Simulación en Gazebo y RViz
+
+a) Simulación del robot con garra usando Gazebo.
+
+b) Simulación del robot con un gancho usando Gazebo.
+
+c) Visualización usando Rviz.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Simulaci%C3%B3n%20en%20Gazebo%20y%20RViz.png?raw=true">
+</p>
