@@ -125,13 +125,21 @@ Esquema de conexiones de la estación en tierra del robot. Las dos líneas de po
 Prototipo de UDRobot en diferentes escenarios:
 
 a) Con un gancho en la parte inferior.
+
 b) Vista lateral en una prueba.
+
 c) Vista lateral Con el propulsor en diferente orientación.
+
 d) Vista detallada del brazo que agarra una pelota.
+
 e) Una inmersión con un buzo.
+
 f) Llevar una botella con un gancho.
+
 g) Agarrar una planta.
+
 h)Aagarrar una pelota.
+
 i) Agarrar una botella.
 
 <p align="center">
