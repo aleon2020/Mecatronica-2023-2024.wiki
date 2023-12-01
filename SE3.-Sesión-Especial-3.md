@@ -1,6 +1,6 @@
 # 1. Conceptos vistos durante la clase (20-11-2023)
 
-En este conjunto de cuatro sesiones impartidas por el profesor Juan Sebastian Cely Gutiérrez, se nos ha hecho una presentación sobre un proyecto de la vida real que él mismo ha realizado, en el cual ha utilizado conceptos y técnicas de Mecatrónica para llevarlo a cabo.
+En este conjunto de cuatro sesiones impartidas por el profesor Juan Sebastian Cely Gutiérrez, se nos ha hecho una presentación sobre un proyecto que él mismo ha realizado, en el cual ha utilizado conceptos y técnicas de Mecatrónica para llevarlo a cabo.
 
 En esta página de la wiki se encuentra un resumen de lo visto durante esta tercera sesión, cuyo contenido viene completo en las diapositivas 'Mecatrónica en un Proyecto Real (Sesión 3).pdf', dentro del directorio 'Sesión Especial 3' de este repositorio de Github.
 
@@ -26,7 +26,7 @@ Se ha propuesto un sistema donde un motor eléctrico de desplazamiento lineal tr
 
 ## 2.3 Testbench y validación
 
-Se propuso como plataforma de validación un esquema donde los cilindros están conectados por dos lineas hidráulicas.
+Se propuso como plataforma de validación un esquema donde los cilindros estuviesen conectados por dos lineas hidráulicas.
 
 Un motor de desplazamiento longitudinal transfiere el movimiento al cilindro de entrada, donde un sensor de longitud mide el desplazamiento del vástago del cilindro de salida, y que a su vez dicho motor contacta con una celda de carga para medir la fuerza.
 
@@ -40,7 +40,7 @@ El valor de la fuerza ejercida por el cilindro de salida es medido por una celda
 
 ## 2.4 Identificación del sistema
 
-El proceso de identificación se baso no solo en los desplazamientos de salida respecto a los de entrada, sino en la relación entre el desplazamiento en la entrada y la fuerza que se realiza en la salida.
+El proceso de identificación se basó no sólo en los desplazamientos de salida respecto a los de entrada, sino en la relación entre el desplazamiento en la entrada y la fuerza que se realiza en la salida.
 
 El sistema identificado es un sistema de segundo orden con sobreimpulso que fue controlado con un controlador del tipo PD.
 
@@ -54,9 +54,9 @@ Encontramos que los movimientos de los motores eléctricos podían desplazar el 
 
 Esto nos abrió la posibilidad de proponer esta metodología como una nueva forma de transferir potencia en mecanismos bajo el agua.
 
-El poseer 2 grados de libertad más la garra era sobredimensionado, por lo que se tenía que reducir un grado para el sistema final.
+El poseer 2 grados de libertad más la garra era sobredimensionado, por lo que se tenía que reducir 1 grado para el sistema final.
 
-Las burbujas en las lineas hidráulicas generan pérdidas de potencia ya que el aire en ellas es compresible, además que éstas tienen que garantizar un sellado hidráulico, y si es posible contar con acumuladores en cada línea.
+Las burbujas en las lineas hidráulicas generan pérdidas de potencia, ya que el aire en ellas es compresible, además que éstas tienen que garantizar un sellado hidráulico, y si es posible contar con acumuladores en cada línea.
 
 ## 2.6 Patente
 
@@ -92,7 +92,7 @@ Para realizar el diseño geométrico del brazo, se optó por hacer una simulaci�
 
 La selección de motores estuvo basada en los valores más elevados del par que debería realizar cada una de las articulaciones en el modelo dinámico aproximado.
 
-Para obtener los valores más elevados se puede realizar de varias formas, siendo la de movimientos en situaciones extremos la usada para este caso. No es válido contemplar sólo los valores estáticos.
+Para obtener los valores más elevados se puede realizar de varias formas, siendo la de movimientos en situaciones extremos la más usada para este caso. No es válido contemplar sólo los valores estáticos.
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Selecci%C3%B3n%20de%20Motores.png?raw=true">
@@ -134,7 +134,7 @@ e) Brazo y garra antes de ser instalados en el robot.
 
 ## 2.13 Validación
 
-Se logro hacer la implementación en el robot. Esto requirió insertar en el tubo dedicado a la tecnología del brazo, toda la electrónica y los sistemas de transmisión de potencia.
+Se logró hacer la implementación en el robot. Esto requirió insertar en el tubo dedicado a la tecnología del brazo toda la electrónica y los sistemas de transmisión de potencia.
 
 El sistema permitía hacer los desplazamientos proyectados, lo que permitiría hacer la puesta en marcha de las pruebas en el tanque.
 
@@ -142,9 +142,9 @@ El sistema permitía hacer los desplazamientos proyectados, lo que permitiría h
 
 ## 3.1 Definición de pruebas
 
-Como un esquema general se planteó hacer un controlador desacoplado, ya que cada uno de los subsistemas obtenidos lo permite.
+Como esquema general se planteó hacer un controlador desacoplado, ya que cada uno de los subsistemas obtenidos lo permite.
 
-Para el caso del control geométrico la implementación se hace solo en dos subsistemas.
+Para el caso del control geométrico la implementación se hace sólo en 2 subsistemas.
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Definici%C3%B3n%20de%20Pruebas.png?raw=true">
@@ -152,7 +152,7 @@ Para el caso del control geométrico la implementación se hace solo en dos subs
 
 ## 3.2 Metodología
 
-Se plantearon dos metodologías para validar cada controlador: Una referente a la reacción frente a perturbación, y otra referente a la capacidad seguir una trayectoria en cada estado.
+Se plantearon 2 metodologías para validar cada controlador: Una referente a la reacción frente a perturbación, y otra referente a la capacidad de seguir una trayectoria en cada estado.
 
 A su vez, cada metodología consistía en 3 pasos (inicio, ejecución y fin), cada uno con tiempos delimitados.
 
@@ -172,7 +172,7 @@ Estas gráficas representan los resultados para lograr la estabilidad del Accele
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Acceleration%20Feedback%20Controller%20(2).png?raw=true">
 </p>
 
-Mientras que estas gráficas muestran los resultados para lograr un seguimiento correcto del Acceleration Feedback Controller, tanto en profundidad como en orientación:
+Mientras que éstas gráficas muestran los resultados para lograr un seguimiento correcto del Acceleration Feedback Controller, tanto en profundidad como en orientación:
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Acceleration%20Feedback%20Controller%20(3).png?raw=true">
@@ -232,7 +232,7 @@ La formulación del control geométrico se basa en la proyección de un vector d
 
 Esta comparación se puede hacer de forma directa.
 
-Para hacer la transformación se usa el operador hat (^) y el operador vee (⋁), que son algunos de los operadores más usados en el álgebra geométrica.
+Para hacer la transformación se usa el operador hat (^) y el operador vee (⋁), que son algunos de los operadores más usados en el álgebra geométrico.
 
 La formulación del controlador está dada por la obtención de la proyección de la orientación del robot.
 
@@ -240,7 +240,7 @@ La formulación del controlador está dada por la obtención de la proyección d
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Control%20Geom%C3%A9trico%20(1).png?raw=true">
 </p>
 
-Con esto, se puede representar un esquema de controlador aproximado.
+Con esto, se puede representar un esquema del controlador aproximado.
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%203/Imagen%20Control%20Geom%C3%A9trico%20(2).png?raw=true">
