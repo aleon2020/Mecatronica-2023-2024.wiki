@@ -1,6 +1,6 @@
 # 1. Conceptos vistos durante la clase (27-11-2023)
 
-En este conjunto de cuatro sesiones impartidas por el profesor Juan Sebastian Cely Gutiérrez, se nos ha hecho una presentación sobre un proyecto de la vida real que él mismo ha realizado, en el cual ha utilizado conceptos y técnicas de Mecatrónica para llevarlo a cabo.
+En este conjunto de cuatro sesiones impartidas por el profesor Juan Sebastian Cely Gutiérrez, se nos ha hecho una presentación sobre un proyecto que él mismo ha realizado, en el cual ha utilizado conceptos y técnicas de Mecatrónica para llevarlo a cabo.
 
 En esta página de la wiki se encuentra un resumen de lo visto durante esta cuarta y última sesión, cuyo contenido viene completo en las diapositivas 'Mecatrónica en un Proyecto Real (Sesión 4).pdf', dentro del directorio 'Sesión Especial 4' de este repositorio de Github.
 
@@ -8,7 +8,7 @@ En esta página de la wiki se encuentra un resumen de lo visto durante esta cuar
 
 ## 2.1 Estructura interna
 
-La estructura del software está basada en ROS1, por lo que se tuvo que crear un paquete en el que se encuentra el software del robot.
+La estructura del software está basada en ROS1, por lo que se tuvo que crear un paquete en el que se encuentre el software del robot.
 
 Algunos elementos como los sensores y la comunicación con el autopiloto tienen paquetes externos al realizado para el robot.
 
@@ -56,7 +56,7 @@ Aunque el robot puede ser controlado desde la terminal, se ha diseñado una inte
 
 ## 2.7 Casos de uso
 
-Para el de la web App se puede interactuar con el robot en diversos modos. Su estructura está dividida en cuatro paquetes básicos y un paquete especial de configuración.
+Para el de la aplicación web se puede interactuar con el robot en diversos modos. Su estructura está dividida en cuatro paquetes básicos y un paquete especial de configuración.
 
 Desde la página web se pueden hacer validaciones básicas de funcionamiento, como el accionamiento del comportamiento del robot.
 
@@ -131,10 +131,10 @@ El experimento consistió en cuatro etapas:
 
 Dotarles de mejores y mayores capacidades de movilidad, por ejemplo, implementándole patas al robot. Este trabajo está inscrito en el proyecto LegSub PGC2018-095939-B-I00.
 
-A partir del desarrollo de esta tesis se desarrollan dos grandes áreas, donde se pueden concentrar esfuerzos:
+A partir del desarrollo de esta tesis se desarrollan 2 grandes áreas, donde se pueden concentrar esfuerzos:
 
 La primera consiste en mejorar los componentes técnicos que generaron conflictos y se detectaron en las pruebas de manipulación (electrónica de potencia, fuentes de alimentación, señales sensoriales y capacidad de cómputo).
 
-La segunda consiste en el manejo del tipo de controladores para éstas aplicaciones que puedan realizar trayectorias óptimas (estabilidad, robustez Y tiempos de estabilización).
+La segunda consiste en el manejo del tipo de controladores para éstas aplicaciones que puedan realizar trayectorias óptimas (estabilidad, robustez y tiempos de estabilización).
 
 Teniendo mejores estrategias de control, se puede plantear la generación óptima de trayectorias a partir del uso eficiente basado en el modelo, teniendo en cuenta estados de orden superior.
