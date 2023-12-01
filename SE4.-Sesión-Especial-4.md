@@ -49,3 +49,7 @@ En este caso, se hace el análisis de diversos modelos propuestos para hacer el 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Simulaci%C3%B3n%20Num%C3%A9rica.png?raw=true">
 </p>
+
+## 2.6 Interfaz web
+
+Aunque el robot puede ser controlado desde la terminal, se ha diseñado una interfaz web que permite hacer una interacción gráfica con el robot. Esto es posible haciendo uso de un brigde de ROS para la conexión web.
