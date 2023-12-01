@@ -27,3 +27,11 @@ c) Visualización usando Rviz.
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Simulaci%C3%B3n%20en%20Gazebo%20y%20RViz.png?raw=true">
 </p>
+
+## 2.3 Conexión externa a ROS
+
+Para conectarse a la red de ROS se usaron diferentes conexiones a través de “bridges”. Esto permitía tener una comunicación externa con elementos que no pertenecían de forma nativa al ecosistema ROS.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Conexi%C3%B3n%20Externa%20a%20ROS.png?raw=true">
+</p>
