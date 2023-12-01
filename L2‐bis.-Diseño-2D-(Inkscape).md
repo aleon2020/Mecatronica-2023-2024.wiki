@@ -1,10 +1,10 @@
 # 1. Conceptos vistos durante la clase (27-09-2023 y 02-10-2023)
 
-En esta [tercera sesión de laboratorio](https://github.com/myTeachingURJC/Mecatronica/wiki/L2_bis:-Dise%C3%B1o-2D.-Inkscape), la cual ha sido extendida a dos sesiones, hemos visto una introducción a Inkscape, un programa de diseño 2D en el que hemos aprendido a hacer dibujos, figuras y formas geométricas, utilizando elementos básicos como cuadrados, rectángulos, círculos, etc ..., además de utilizar otras herramientas como los nodos, la pluma y el ajuste de elementos.
+En esta [tercera sesión de laboratorio](https://github.com/myTeachingURJC/Mecatronica/wiki/L2_bis:-Dise%C3%B1o-2D.-Inkscape), la cual ha sido extendida a dos sesiones, hemos visto una introducción a Inkscape, un programa de diseño 2D en el que hemos aprendido a hacer dibujos, figuras y formas geométricas, utilizando elementos básicos como cuadrados, rectángulos, círculos, etc, además de utilizar otras herramientas como los nodos, la pluma y el ajuste de elementos.
 
 # 2. Ejercicios propuestos
 
-Una vez finalizada la clase, se nos han propuesto una serie de ejercicios para dominar todo lo aprendido. A continuación se muestran todos y cada uno de los ejercicios y la solución que he aportado a cada uno de ellos:
+Una vez finalizada la clase, se nos ha propuesto una serie de ejercicios para dominar todo lo aprendido. A continuación se muestran todos y cada uno de los ejercicios y la solución que he aportado a cada uno de ellos:
 
 ## 2.1 Ejercicio 1: Dibujar un robot con rectángulos
 
@@ -48,7 +48,7 @@ A continuación adjunto una captura en la que se muestra mi solución a este eje
 
 ## 2.5 Ejercicio 5: Mosaicos de figuras geométricas
 
-Para practicar la creación de trayectos compuestos de segmentos rectos, crea mosaicos y grupos de figuras geométricas: estrellas, triángulos, pentágonos, flechas, etc ...
+Para practicar la creación de trayectos compuestos de segmentos rectos, crea mosaicos y grupos de figuras geométricas: estrellas, triángulos, pentágonos, flechas, etc.
 
 A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 5.svg'):
 
@@ -58,7 +58,7 @@ A continuación adjunto una captura en la que se muestra mi solución a este eje
 
 ## 2.6 Ejercicio 6: Objetos con curvas
 
-Para practicar la creación de objetos con trayectos curvos (usando curvas de bezier) se propone dibujar una nube, una mano, una margarita y una cara vista de perfil, usando la herramienta de la pluma para generar los contornos.
+Para practicar la creación de objetos con trayectos curvos (usando curvas de Bezier), se propone dibujar una nube, una mano, una margarita y una cara vista de perfil, usando la herramienta de la pluma para generar los contornos.
 
 A continuación adjunto una captura en la que se muestra mi solución a este ejercicio (fichero 'Solución Reto 6.svg'):
 
