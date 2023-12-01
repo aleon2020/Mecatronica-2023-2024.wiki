@@ -35,3 +35,7 @@ Para conectarse a la red de ROS se usaron diferentes conexiones a través de “
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-2023-2024/blob/main/Sesi%C3%B3n%20Especial%204/Imagen%20Conexi%C3%B3n%20Externa%20a%20ROS.png?raw=true">
 </p>
+
+## 2.4 Operación del robot
+
+La puesta en marcha del robot podía realizarse a través de la terminal, y usando los componentes de control de Simulink. Esto permitía controlar al agente desde un elemento externo de ROS.
