@@ -7,6 +7,7 @@
 * [S2. Estructuras mecánicas](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/S2.-Estructuras-mec%C3%A1nicas)
 * [S3. Estructuras mecánicas (II)](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/S3.-Estructuras-mec%C3%A1nicas-(II))
 * [S4. Estructuras mecánicas (III)](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/S4.-Estructuras-mec%C3%A1nicas-(III))
+* [S7. Procesadores en FPGA (Risc-V)](https://github.com/aleon2020/Mecatronica-2023-2024/wiki/S7.-Procesadores-en-FPGA-(Risc%E2%80%90V))
 
 # LABORATORIO
 
